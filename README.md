@@ -10,13 +10,13 @@ I’m Giuseppe Zileni, an AI solution architect and senior developer based in Gi
 
 ## [Agent Engineering Studio](https://github.com/agent-engineering-studio)
 
-At **Agent Engineering Studio**, I work on open-source tools for geospatial analysis, AI agents and public services.
+**Agent Engineering Studio** is my personal lab for open-source experiments with AI, environmental data and civic technology.
 
 | Project | What you can explore |
 | --- | --- |
-| [Limen](https://github.com/agent-engineering-studio/limen) | Explore landslide, flood and wildfire risk across Italy on a map and see how the next 72 hours are assessed. |
+| [dpc-radar](https://github.com/agent-engineering-studio/dpc-radar) | Explore rainfall measurements from Italian civil protection radars. [Read the post](https://agentengineering.it/en/blog/pioggia-radar-protezione-civile-dpc-radar/) |
+| [ispra-idrogeo](https://github.com/agent-engineering-studio/ispra-idrogeo) | Explore Italy’s landslide inventory and flood hazard maps. [Read the post](https://agentengineering.it/en/blog/frane-pericolo-idrogeologico-ispra-idrogeo/) |
 | [Knowledge Graph](https://github.com/agent-engineering-studio/knowledge-graph) | Follow the examples from my book *AI che Ragiona* to connect Neo4j, GraphRAG and agents through MCP. |
-| [MCP GeoServer](https://github.com/agent-engineering-studio/mcp-geo-server) | Ask for a map in plain language and see how an agent translates the request into GeoServer operations. |
 | [QuandoPassa](https://github.com/agent-engineering-studio/quandopassa) | Find the next bus and see its estimated position based on published GTFS schedules. |
 | [Spazio Comune](https://github.com/agent-engineering-studio/spazio-comune) | Find available time slots and book municipal facilities online. |
 
