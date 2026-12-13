@@ -1,6 +1,12 @@
 <img src="assets/profile-architecture.svg" width="100%" alt="Giuseppe Zileni — AI Solution Architect at Hevolus Innovation" />
 
+<img align="right" src="assets/claude-certified-developer-foundations.png" alt="Anthropic — Claude Certified Developer — Foundations" width="135" />
+
 I’m Giuseppe Zileni, an AI solution architect and senior developer based in Gioia del Colle, Italy. I build AI systems that connect language models to data and services. My work spans agent orchestration, knowledge graphs and geospatial applications.
+
+**Claude Certified Developer — Foundations** · Anthropic
+
+<br clear="right" />
 
 ## [Agent Engineering Studio](https://github.com/agent-engineering-studio)
 
